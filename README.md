@@ -8,6 +8,14 @@ It runs as a normal Windows program: no emulator and no BIOS. You need your own 
 
 ---
 
+<img width="1920" height="1080" alt="5 options" src="https://github.com/user-attachments/assets/f9155c52-cd7e-47b3-b3a9-02b91d82e8b4" />
+<img width="1920" height="1080" alt="4 cockpit" src="https://github.com/user-attachments/assets/ea236588-aede-419f-981e-59c0d262da73" />
+<img width="1920" height="1080" alt="3 clouds and city" src="https://github.com/user-attachments/assets/3abdb893-797a-4a9a-9e56-f96f54ec9c6f" />
+<img width="1920" height="1080" alt="2 sunset" src="https://github.com/user-attachments/assets/4e905e23-541e-41a0-afb4-b41da4265290" />
+<img width="1920" height="1080" alt="1 main picture" src="https://github.com/user-attachments/assets/59e1200d-5eee-4727-99b2-574dc9ff1a3b" />
+
+
+
 ## Quick start
 
 1. Download `Living Lethal Skies 1.0.zip` and unpack it into a normal folder, for example `C:\Games`. Don't use `Program Files`.
