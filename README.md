@@ -132,6 +132,16 @@ The rule was: respect each mission. It should feel like the same mission, but mo
 
 ---
 
+## How it started
+
+| First days of the port (19 December 2026) | Version 1.0 |
+|---|---|
+| ![First days of the port](https://github.com/itzfor/Living-Lethal-Skies/raw/main/pictures/first-days.jpg) | ![Version 1.0](https://github.com/itzfor/Living-Lethal-Skies/raw/main/pictures/version-1.0.jpg) |
+
+The left picture is our own early, broken PC version. The original game on the PS2 never looked like that.
+
+---
+
 ## Controls
 
 ### Controller (AC Controls, the default in flight)
