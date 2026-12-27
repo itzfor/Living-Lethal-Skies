@@ -1,5 +1,7 @@
 # Living Lethal Skies
 
+<img width="1920" height="1080" alt="1 main picture" src="https://github.com/user-attachments/assets/59e1200d-5eee-4727-99b2-574dc9ff1a3b" />
+
 **A PC version of the PlayStation 2 air combat game *Lethal Skies: Elite Pilot - Team SW*, with new skies, light, clouds, fire and smoke in all 20 missions, HD textures, widescreen, modern controls and an arcade flight mode.**
 
 It runs as a normal Windows program: no emulator and no BIOS. You need your own copy of the game (US version) as an ISO file.
@@ -7,14 +9,6 @@ It runs as a normal Windows program: no emulator and no BIOS. You need your own 
 > **Play it with the HD textures!** The game was built and tuned with them, and it takes one click to get them. [See why](#hd-textures-strongly-recommended).
 
 ---
-
-<img width="1920" height="1080" alt="5 options" src="https://github.com/user-attachments/assets/f9155c52-cd7e-47b3-b3a9-02b91d82e8b4" />
-<img width="1920" height="1080" alt="4 cockpit" src="https://github.com/user-attachments/assets/ea236588-aede-419f-981e-59c0d262da73" />
-<img width="1920" height="1080" alt="3 clouds and city" src="https://github.com/user-attachments/assets/3abdb893-797a-4a9a-9e56-f96f54ec9c6f" />
-<img width="1920" height="1080" alt="2 sunset" src="https://github.com/user-attachments/assets/4e905e23-541e-41a0-afb4-b41da4265290" />
-<img width="1920" height="1080" alt="1 main picture" src="https://github.com/user-attachments/assets/59e1200d-5eee-4727-99b2-574dc9ff1a3b" />
-
-
 
 ## Quick start
 
@@ -51,11 +45,37 @@ They keep the original art: most pictures are the game's own, enlarged 4 times w
 | **Install from ZIP** | For a texture pack that is already on your PC |
 | **Make from my disc** | Makes them on your own PC. About an hour on a fast graphics card, longer on a slow one. Doesn't include the surface maps (shine, metal, rivets). |
 
+The textures have their own page: **[Living Lethal Skies HD Textures](https://github.com/itzfor/Living-Lethal-Skies-HD-Textures)**.
+
+<details>
+<summary><b>Downloading them by hand from GitHub</b></summary>
+
+The launcher does all of this for you. If you prefer to do it yourself:
+
+1. Download the three files `textures.zip.part1`, `textures.zip.part2` and `textures.zip.part3` from the [textures release](https://github.com/itzfor/Living-Lethal-Skies-HD-Textures/releases/tag/textures-1.0) into one folder.
+2. Open that folder, click the address bar, type `cmd` and press Enter.
+3. Paste this line and press Enter. It joins the three parts into one ZIP:
+
+   ```
+   copy /b textures.zip.part1+textures.zip.part2+textures.zip.part3 textures.zip
+   ```
+
+4. In the launcher, press **HD textures**, then **Install from ZIP**, and choose `textures.zip`.
+5. When it says **Installed**, you can delete the ZIP and the three parts.
+
+</details>
+
 You can also download them inside the game: **Living Lethal Skies Options > Display > HD Textures**. **Check for updates** tells you if there is a newer version.
 
 ---
 
 ## What's new
+
+<img width="1920" height="1080" alt="2 sunset" src="https://github.com/user-attachments/assets/4e905e23-541e-41a0-afb4-b41da4265290" />
+
+<img width="1920" height="1080" alt="3 clouds and city" src="https://github.com/user-attachments/assets/3abdb893-797a-4a9a-9e56-f96f54ec9c6f" />
+
+<img width="1920" height="1080" alt="4 cockpit" src="https://github.com/user-attachments/assets/ea236588-aede-419f-981e-59c0d262da73" />
 
 ### Living Skies: a new look for all 20 missions
 The rule was: respect each mission. It should feel like the same mission, but modern.
@@ -90,6 +110,8 @@ The rule was: respect each mission. It should feel like the same mission, but mo
 - All keyboard and mouse keys can be changed in the game
 
 ### Picture and performance
+
+<img width="1920" height="1080" alt="5 options" src="https://github.com/user-attachments/assets/f9155c52-cd7e-47b3-b3a9-02b91d82e8b4" />
 - Draws on your graphics card, up to 6 times the original resolution
 - 16:9 widescreen in flight and in the menus, or the original 4:3
 - Up to 8x MSAA anti-aliasing, FXAA and sharp texture filtering
