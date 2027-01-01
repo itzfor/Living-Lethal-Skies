@@ -605,6 +605,81 @@ namespace
         stream->Release();
         return image;
     }
+    std::string toUtf8(const std::wstring &w)
+    {
+        if (w.empty())
+            return {};
+        const int n = WideCharToMultiByte(CP_UTF8, 0, w.data(), static_cast<int>(w.size()), nullptr, 0, nullptr, nullptr);
+        std::string s(n > 0 ? static_cast<size_t>(n) : 0u, '\0');
+        if (n > 0)
+            WideCharToMultiByte(CP_UTF8, 0, w.data(), static_cast<int>(w.size()), s.data(), n, nullptr, nullptr);
+        return s;
+    }
+
+    void writeLine(const std::string &line)
+    {
+        const HANDLE out = GetStdHandle(STD_OUTPUT_HANDLE);
+        if (!out || out == INVALID_HANDLE_VALUE)
+            return;
+        std::string buf = line + "\n";
+        DWORD written = 0;
+        WriteFile(out, buf.data(), static_cast<DWORD>(buf.size()), &written, nullptr);
+    }
+
+    // Windowless setup mode for launchers (e.g. RecompLauncher): --prepare [--game=<iso> | --game <iso>]
+    int runPrepare(const fs::path &root, const std::wstring &isoArg)
+    {
+        if (disc::installed(root))
+        {
+            writeLine("progress 1 Already built");
+            return 0;
+        }
+        if (isoArg.empty())
+        {
+            writeLine("wrong-input game Missing path to your US Lethal Skies ISO (SLUS-20386).");
+            return 1;
+        }
+        writeLine("progress 0.01 Checking your ISO");
+        std::atomic<uint64_t> done = 0, total = 0;
+        std::atomic<bool> cancel = false, finished = false;
+        std::wstring result;
+        std::thread worker([&] { result = disc::unpack(isoArg, root, done, total, cancel), finished = true; });
+        int lastPct = -1;
+        while (!finished)
+        {
+            const uint64_t t = total, d = done;
+            if (t > 0)
+            {
+                const int pct = static_cast<int>(std::min<uint64_t>(99, d * 100 / t));
+                if (pct != lastPct)
+                {
+                    lastPct = pct;
+                    const double frac = 0.02 + 0.96 * (static_cast<double>(d) / static_cast<double>(t));
+                    char line[96];
+                    snprintf(line, sizeof(line), "progress %.2f Unpacking game files (%d%%)", frac, pct);
+                    writeLine(line);
+                }
+            }
+            Sleep(100);
+        }
+        worker.join();
+        if (!result.empty())
+        {
+            std::string msg = toUtf8(result);
+            for (char &c : msg)
+                if (c == '\r' || c == '\n')
+                    c = ' ';
+            const bool badInput = result.rfind(L"This file is not an ISO", 0) == 0 ||
+                                  result.rfind(L"This ISO is damaged", 0) == 0 ||
+                                  result.rfind(L"This is another disc", 0) == 0 ||
+                                  result.rfind(L"This is the right game, but", 0) == 0 ||
+                                  result.rfind(L"The ISO cannot be opened", 0) == 0;
+            writeLine((badInput ? "wrong-input game " : "") + msg);
+            return 1;
+        }
+        writeLine("progress 1 Ready to play");
+        return 0;
+    }
 }
 
 int WINAPI wWinMain(HINSTANCE self, HINSTANCE, PWSTR, int)
@@ -612,6 +687,30 @@ int WINAPI wWinMain(HINSTANCE self, HINSTANCE, PWSTR, int)
     wchar_t me[4096] = {};
     GetModuleFileNameW(nullptr, me, 4096);
     s_root = fs::path(me).parent_path();
+    int argc = 0;
+    PWSTR *const argv = CommandLineToArgvW(GetCommandLineW(), &argc);
+    bool prepareMode = false;
+    std::wstring gameArg;
+    if (argv)
+    {
+        for (int i = 1; i < argc; ++i)
+        {
+            const std::wstring a = argv[i];
+            if (a == L"--prepare")
+                prepareMode = true;
+            else if (a.rfind(L"--game=", 0) == 0)
+                gameArg = a.substr(7);
+            else if (a == L"--game" && i + 1 < argc)
+                gameArg = argv[++i];
+        }
+    }
+    if (prepareMode)
+    {
+        const int rc = runPrepare(s_root, gameArg);
+        if (argv)
+            LocalFree(argv);
+        return rc;
+    }
     CoInitializeEx(nullptr, COINIT_APARTMENTTHREADED);
     ULONG_PTR token = 0;
     const Gdiplus::GdiplusStartupInput input;
@@ -653,9 +752,10 @@ int WINAPI wWinMain(HINSTANCE self, HINSTANCE, PWSTR, int)
     ShowWindow(s_window, SW_SHOWNORMAL);
     SetFocus(s_main);
     SetTimer(s_window, kTick, 100, nullptr);
-    int n = 0;
-    if (PWSTR *const args = CommandLineToArgvW(GetCommandLineW(), &n); args && n > 1)
-        unpack(args[1]); // an ISO dropped on the program
+    if (argv && argc > 1)
+        unpack(argv[1]); // an ISO dropped on the program
+    if (argv)
+        LocalFree(argv);
 
     MSG m;
     while (GetMessageW(&m, nullptr, 0, 0) > 0)
