@@ -1,0 +1,261 @@
+{
+  "$schema": "https://recomplauncher.com/schema/recomplauncher.json",
+  "format": 1,
+  "repo": "itzfor/Living-Lethal-Skies",
+  "inputs": [
+    {
+      "id": "game",
+      "label": "Your disc image (.iso) of the USA PlayStation 2 release (SLUS-20386).",
+      "help": "Lethal Skies: Elite Pilot - Team SW (US). Only the original US release works.",
+      "formats": [
+        { "type": "file", "extensions": ["iso"] }
+      ],
+      "check": {
+        "iso9660": "SLUS_203.86",
+        "ids": ["SLUS-20386"]
+      }
+    }
+  ],
+  "prepare": {
+    "program": ["Living Lethal Skies.exe"],
+    "args": ["--prepare", "--game={input:game}"],
+    "label": "Unpacking game files from your ISO",
+    "done": ["{install}/disc/SLUS_203.86"],
+    "keeps_copy": true
+  },
+  "start": {
+    "program": ["bin/LivingLethalSkies.exe"],
+    "opens": "game"
+  },
+  "config": [
+    {
+      "id": "main",
+      "format": "ini",
+      "file": [
+        { "path": "{install}/graphics.ini" }
+      ]
+    }
+  ],
+  "saves": [
+    "{install}/Saves"
+  ],
+  "folders": {
+    "game": [
+      { "path": "{install}/disc" }
+    ],
+    "saves": [
+      { "path": "{install}/Saves" }
+    ],
+    "logs": [
+      { "path": "{install}/logs" }
+    ]
+  },
+  "system": {
+    "minimum": {
+      "os": "64-bit Windows",
+      "gpu": "DirectX 11",
+      "storage": "2 GB"
+    },
+    "notes": "About 5 GB more for the optional HD textures (9.7 GB free while they install). Developed on an RTX 3080 with a Ryzen 7 5800X, holding 60 FPS at 2560x1440; slower computers have not been tested."
+  },
+  "settings": [
+    {
+      "id": "display_mode",
+      "label": "Display Mode",
+      "group": "Display",
+      "choices": [
+        { "label": "Windowed", "set": { "displayMode": "0" } },
+        { "label": "Borderless Fullscreen", "set": { "displayMode": "1" } },
+        { "label": "Fullscreen", "set": { "displayMode": "2" } }
+      ],
+      "defaults": { "displayMode": "2" }
+    },
+    {
+      "id": "aspect",
+      "label": "Aspect Ratio",
+      "group": "Display",
+      "help": "16:9 widens the view in flight and menus. 4:3 is the original PS2 shape.",
+      "choices": [
+        { "label": "4:3 Original", "set": { "aspect": "0" } },
+        { "label": "16:9 Widescreen", "set": { "aspect": "1" } },
+        { "label": "Stretch to Window", "set": { "aspect": "2" } },
+        { "label": "Raw 640x448", "set": { "aspect": "3" } }
+      ],
+      "defaults": { "aspect": "1" }
+    },
+    {
+      "id": "vsync",
+      "label": "VSync",
+      "group": "Display",
+      "choices": [
+        { "label": "Off", "set": { "vsync": "0" } },
+        { "label": "On", "set": { "vsync": "1" } }
+      ],
+      "defaults": { "vsync": "1" }
+    },
+    {
+      "id": "frame_rate",
+      "label": "Frame Rate",
+      "group": "Display",
+      "help": "The game always runs at 60 FPS. Capped at 60 gives even frame pacing on G-SYNC / FreeSync monitors.",
+      "choices": [
+        { "label": "Monitor refresh rate", "set": { "frameRate": "0" } },
+        { "label": "Capped at 60 FPS", "set": { "frameRate": "1" } }
+      ],
+      "defaults": { "frameRate": "0" }
+    },
+    {
+      "id": "fps_counter",
+      "label": "FPS Counter",
+      "group": "Display",
+      "choices": [
+        { "label": "Off", "set": { "fpsCounter": "0" } },
+        { "label": "On", "set": { "fpsCounter": "1" } }
+      ],
+      "defaults": { "fpsCounter": "0" }
+    },
+    {
+      "id": "renderer",
+      "label": "Renderer",
+      "group": "Graphics",
+      "help": "PC Enhanced uses DirectX 11 with modern lighting, clouds and HD textures. PS2 Original emulates the original GS.",
+      "choices": [
+        { "label": "PS2 Original", "set": { "renderer": "0" } },
+        { "label": "PC Enhanced", "set": { "renderer": "1" } }
+      ],
+      "defaults": { "renderer": "1" }
+    },
+    {
+      "id": "render_scale",
+      "label": "Internal Resolution",
+      "group": "Graphics",
+      "help": "Multiples of the original 640x448 resolution. Lower this first if the game runs slowly.",
+      "choices": [
+        { "label": "1x (640x448)", "set": { "renderScale": "1" } },
+        { "label": "2x", "set": { "renderScale": "2" } },
+        { "label": "3x", "set": { "renderScale": "3" } },
+        { "label": "4x", "set": { "renderScale": "4" } },
+        { "label": "5x", "set": { "renderScale": "5" } },
+        { "label": "6x", "set": { "renderScale": "6" } }
+      ],
+      "defaults": { "renderScale": "3" },
+      "when": { "renderer": "1" }
+    },
+    {
+      "id": "msaa",
+      "label": "Anti-Aliasing (MSAA)",
+      "group": "Graphics",
+      "choices": [
+        { "label": "Off", "set": { "msaa": "1" } },
+        { "label": "2x", "set": { "msaa": "2" } },
+        { "label": "4x", "set": { "msaa": "4" } },
+        { "label": "8x", "set": { "msaa": "8" } }
+      ],
+      "defaults": { "msaa": "4" },
+      "when": { "renderer": "1" }
+    },
+    {
+      "id": "tex_filter",
+      "label": "Texture Filtering",
+      "group": "Graphics",
+      "choices": [
+        { "label": "Game's own", "set": { "texFilter": "0" } },
+        { "label": "Trilinear", "set": { "texFilter": "1" } },
+        { "label": "Anisotropic 16x", "set": { "texFilter": "2" } }
+      ],
+      "defaults": { "texFilter": "2" },
+      "when": { "renderer": "1" }
+    },
+    {
+      "id": "upscaler",
+      "label": "Upscaler",
+      "group": "Graphics",
+      "choices": [
+        { "label": "Nearest", "set": { "upscaler": "0" } },
+        { "label": "Bilinear", "set": { "upscaler": "1" } },
+        { "label": "Bicubic (Sharp)", "set": { "upscaler": "2" } },
+        { "label": "Sharp Bilinear", "set": { "upscaler": "3" } }
+      ],
+      "defaults": { "upscaler": "2" }
+    },
+    {
+      "id": "fxaa",
+      "label": "FXAA",
+      "group": "Graphics",
+      "choices": [
+        { "label": "Off", "set": { "fxaa": "0" } },
+        { "label": "On", "set": { "fxaa": "1" } }
+      ],
+      "defaults": { "fxaa": "1" }
+    },
+    {
+      "id": "hd_textures",
+      "label": "HD Textures",
+      "group": "Graphics",
+      "help": "Uses the optional HD texture pack when installed in the HD Textures folder.",
+      "choices": [
+        { "label": "Off", "set": { "hdTextures": "0" } },
+        { "label": "On", "set": { "hdTextures": "1" } }
+      ],
+      "defaults": { "hdTextures": "1" },
+      "when": { "renderer": "1" }
+    },
+    {
+      "id": "hud_remaster",
+      "label": "Sharp HUD",
+      "group": "Graphics",
+      "choices": [
+        { "label": "Off", "set": { "hudRemaster": "0" } },
+        { "label": "On", "set": { "hudRemaster": "1" } }
+      ],
+      "defaults": { "hudRemaster": "1" },
+      "when": { "renderer": "1" }
+    },
+    {
+      "id": "flight_model",
+      "label": "Flight Model",
+      "group": "Gameplay & Controls",
+      "help": "Arcade adds high-G turns, faster missile lock and target camera. Original keeps the PS2 handling.",
+      "choices": [
+        { "label": "Original", "set": { "flightModel": "0" } },
+        { "label": "Arcade", "set": { "flightModel": "1" } }
+      ],
+      "defaults": { "flightModel": "1" }
+    },
+    {
+      "id": "controls",
+      "label": "Control Layout",
+      "group": "Gameplay & Controls",
+      "choices": [
+        { "label": "Original", "set": { "controls": "0" } },
+        { "label": "AC Controls", "set": { "controls": "1" } },
+        { "label": "Mouse & Keyboard", "set": { "controls": "2" } }
+      ],
+      "defaults": { "controls": "1" }
+    },
+    {
+      "id": "buttons",
+      "label": "Button Prompts",
+      "group": "Gameplay & Controls",
+      "choices": [
+        { "label": "Auto", "set": { "buttons": "0" } },
+        { "label": "Xbox", "set": { "buttons": "1" } },
+        { "label": "PlayStation", "set": { "buttons": "2" } },
+        { "label": "Keyboard & Mouse", "set": { "buttons": "3" } }
+      ],
+      "defaults": { "buttons": "0" }
+    }
+  ],
+  "actions": [
+    {
+      "id": "saves",
+      "label": "Open Saves Folder",
+      "open": "saves"
+    },
+    {
+      "id": "logs",
+      "label": "Open Logs Folder",
+      "open": "logs"
+    }
+  ]
+}
