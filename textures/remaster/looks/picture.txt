@@ -1,0 +1,138 @@
+# ============================================================================================
+# THE WHOLE 3D PICTURE, before the HUD is drawn over it. Save this file while the game runs and it
+# is read again within a second. Lines at the top are for all missions; below "[mission 19]" for that one only.
+# Used by finishPicture() in gs_hw_renderer.inl (shader: gs_hw_finish.inl).
+# ============================================================================================
+pictureOn        = 0       # 1 = glow, black level, contrast and curve are laid on the 3D view BEFORE the HUD. 0 = the old way, over everything
+pictureBloom     = 0.08    # glow of bright places. The menu's Bloom slider still works: this is its strength at 0.15 (twice the slider, twice the glow)
+pictureThreshold = 0.75    # only what is brighter than this glows (the old way: 0.62)
+pictureCurve     = 0.5     # how much of the ACES film curve: 0 = none, 1 = all
+pictureExposure  = 1.0     # brighter above 1, darker below
+pictureWhite     = 1.15    # this brightness becomes full white; higher = softer highlights
+pictureBlack     = 0.03    # this brightness becomes black: takes the haze's grey veil out of the shadows. Contrast: the menu's slider
+
+[mission 5]
+pictureOn        = 1
+pictureBlack     = 0.055   # more would crush the cockpit's frame
+pictureExposure  = 1.12    # the middle greys stay about where they were
+
+[mission 19]
+pictureOn        = 1
+pictureBlack     = 0.045   # dark by itself: more would crush the shadows
+pictureExposure  = 1.2
+
+[mission 1]
+pictureOn        = 1
+pictureBlack     = 0.02
+pictureExposure  = 1.12
+pictureCurve     = 0.5
+
+[mission 2]
+pictureOn        = 1
+pictureBlack     = 0.04
+pictureExposure  = 1
+pictureCurve     = 0.5
+
+[mission 3]
+pictureOn        = 1
+pictureBlack     = 0.025
+pictureExposure  = 1
+pictureCurve     = 0.5
+
+[mission 4]
+pictureOn        = 1
+pictureBlack     = 0.02
+pictureExposure  = 1.1
+pictureCurve     = 0.35
+pictureBloom     = 0.15
+pictureThreshold = 0.60
+
+[mission 6]
+pictureOn        = 1
+pictureBlack     = 0.03
+pictureExposure  = 1
+pictureCurve     = 0.5
+
+[mission 7]
+pictureOn        = 1
+pictureBlack     = 0.004
+pictureExposure  = 1.12
+pictureCurve     = 0.35
+
+[mission 8]
+pictureOn        = 1
+pictureBlack     = 0.003
+pictureExposure  = 1.25
+pictureCurve     = 0.15
+
+[mission 9]
+pictureOn        = 1
+pictureBlack     = 0.015
+pictureExposure  = 1
+pictureCurve     = 0.5
+
+[mission 10]
+pictureOn        = 1
+pictureBlack     = 0.01
+pictureExposure  = 1
+pictureCurve     = 0.35
+pictureBloom     = 0.15
+pictureThreshold = 0.60
+
+[mission 11]
+pictureOn        = 1
+pictureBlack     = 0.03
+pictureExposure  = 1
+pictureCurve     = 0.5
+
+[mission 12]
+pictureOn        = 1
+pictureBlack     = 0.02
+pictureExposure  = 1.1
+pictureCurve     = 0.4
+
+[mission 13]
+pictureOn        = 1
+pictureBlack     = 0.003
+pictureExposure  = 1.35
+pictureCurve     = 0.1
+
+[mission 14]
+pictureOn        = 1
+pictureBlack     = 0.02
+pictureExposure  = 1.05
+pictureCurve     = 0.35
+pictureBloom     = 0.15
+pictureThreshold = 0.60
+
+[mission 15]
+pictureOn        = 1
+pictureBlack     = 0.002
+pictureExposure  = 1.25
+pictureCurve     = 0.15
+
+[mission 16]
+pictureOn        = 1
+pictureBlack     = 0.01
+pictureExposure  = 1.12
+pictureCurve     = 0.35
+pictureBloom     = 0.15
+pictureThreshold = 0.60
+
+[mission 17]
+pictureOn        = 1
+pictureBlack     = 0.025
+pictureExposure  = 1
+pictureCurve     = 0.5
+
+[mission 18]
+pictureOn        = 1
+pictureBlack     = 0.035
+pictureExposure  = 1.05
+pictureCurve     = 0.5
+
+[mission 20]
+pictureOn        = 1
+pictureBlack     = 0.001
+pictureExposure  = 1.35
+pictureCurve     = 0.1

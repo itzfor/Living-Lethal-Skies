@@ -1,0 +1,33 @@
+# Mission 10: brown craters, 17:00: a burning orange evening. (Values: gs_hw_look.inl.)
+ground = 4 0 0 0.35
+clouds = 0 0.6 14 6
+devils = 0
+wind = 0.919 0.394 0 0
+skyTop = 0.7 0.36 0.12 1.3e+03
+skyTopHigh = 0.434 0.223 0.0744 1.8
+skyLow = 0.96 0.58 0.22 5.8e+04
+skyLowHigh = 0.902 0.545 0.207 0.8
+haze = 0.8 0.46 0.19 0.9
+hazeSun = 0.936 0.58 0.273 0.85
+glow = 1 0.66 0.34 0.06
+sunLight = 0.58 0.383 0.197 .72
+shade = 0.42 0.31 0.24 0.55
+objSun = 0.65 0.429 0.221
+objShade = 0.391 0.301 0.245
+objBelow = 0.0828 0.0476 0.0197
+gradeShade = 1.3 0.959 0.742
+gradeSun = 1.56 1.03 0.53
+cloudSun = 1.3 0.858 0.442 0.9
+cloudHigh = 0.665 0.412 0.24
+cloudLow = 0.642 0.416 0.219
+cloudBelow = 0.176 0.101 0.0418
+ice = 1.06 0.665 0.295 0.8
+beam = 0.6 0.345 0.143 0.28
+beamSun = 0.8 0.487 0.223 0.16
+shaft = 1 0.66 0.34
+wispLow = 0.92 0.529 0.218 0.14
+wispCloud = 1 0.638 0.242 0.45
+sun = 0.70 -0.36 -0.62
+fog = 1 1 1 1 1 1 1 1 1 1 1 0.981 0.933 0.871 0.803 0.733 0.662 0.593 0.526 0.462 0.401 0.342 0.287 0.235 0.185 0.138 0.093 0.0518 0.00723 0 0 0
+# How much planes, windows and wet ground mirror the sky.
+gloss = 0.8

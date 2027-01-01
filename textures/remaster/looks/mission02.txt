@@ -1,0 +1,3 @@
+# Mission 2: the desert, where Living Skies began. Its other numbers stand in gs_hw_look.inl.
+# How much planes, windows and wet ground mirror the sky.
+gloss = 0.7

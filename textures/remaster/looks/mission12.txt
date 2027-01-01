@@ -1,0 +1,34 @@
+# Mission 12: a canyon in the storm, 18:00, dark grey, wind and rain. (Values: gs_hw_look.inl.)
+ground = 2
+clouds = 1 1.35 38 16
+devils = 0
+wind = 0.919 0.394 0 0
+skyTop = 0.24 0.235 0.23 1.3e+03
+skyTopHigh = 0.187 0.183 0.179 1.8
+skyLow = 0.4 0.385 0.37 2.4e+04
+skyLowHigh = 0.376 0.362 0.348 0.8
+haze = 0.33 0.315 0.3 0.9
+hazeSun = 0.386 0.364 0.339 1.25
+glow = 1 0.93 0.85 0.02
+sunLight = 0.24 0.223 0.204 .72
+shade = 0.35 0.34 0.335 0.3
+objSun = 0.269 0.25 0.228
+objShade = 0.326 0.33 0.342
+objBelow = 0.0361 0.0344 0.0328
+gradeShade = 1.02 0.995 0.98
+gradeSun = 1.12 1.04 0.954
+cloudSun = 1.02 0.949 0.867 0.9
+cloudHigh = 0.382 0.372 0.366
+cloudLow = 0.355 0.343 0.334
+cloudBelow = 0.0726 0.0693 0.066
+ice = 0.44 0.417 0.392 0.8
+beam = 0.247 0.236 0.225 0.28
+beamSun = 0.33 0.312 0.292 0.16
+shaft = 1 0.93 0.85
+wispLow = 0.38 0.362 0.345 0.14
+wispCloud = 0.44 0.424 0.407 0.45
+stone = 0.62 0.29 0.14 0.6
+night = 0 0 0.7 0.4
+fog = 1 1 1 1 0.994 0.755 0.603 0.491 0.408 0.344 0.291 0.249 0.213 0.183 0.157 0.135 0.116 0.0983 0.0829 0.0691 0.0567 0.0456 0.0354 0.0262 0.0175 0.00995 0 0 0 0 0 0
+# How much planes, windows and wet ground mirror the sky.
+gloss = 0.7

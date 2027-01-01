@@ -1,0 +1,30 @@
+LIVING LETHAL SKIES
+Copyright (C) 2026 itzfor
+
+PS2Recomp is copyright of ran-j and the contributors of PS2Recomp. This version
+was changed for Living Lethal Skies in December 2026.
+
+This program is free software: you can redistribute it and/or modify it under
+the terms of the GNU General Public License, version 3, as published by the Free
+Software Foundation. It comes WITHOUT ANY WARRANTY; without even the implied
+warranty of merchantability or fitness for a particular purpose. See
+PS2Recomp-GPL-3.0.txt (in the source: LICENSE).
+
+ADDITIONAL TERMS under section 7 of the GNU GPL, version 3, for the material
+that Living Lethal Skies adds to PS2Recomp:
+
+1. Section 7(b): the copyright notices, this file, AUTHORS.txt, and the line
+   "Living Lethal Skies, (C) 2026 itzfor" that the launcher shows must be
+   preserved. A changed version that shows legal notices or credits on the
+   screen must show that line among them.
+
+2. Section 7(c): changed versions must be marked in a reasonable way as
+   different from the original, and its origin must not be misrepresented.
+
+3. Section 7(d) and (e): no right is given to use the name "itzfor" for
+   publicity, or the names "itzfor" and "Living Lethal Skies" as trade names or
+   trademarks. A changed version should have a name of its own. It may say that
+   it is based on Living Lethal Skies by itzfor.
+
+These terms do not cover PS2Recomp itself, the parts made by others, or the
+original game.

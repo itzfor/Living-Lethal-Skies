@@ -1,0 +1,9 @@
+# Made by textures/make_signs.py
+bar 368 29 59bbf5971e116184 40fb8fa4baf17c3c
+l1 24 10 abc656dc1305dae7 98fb5a11747c8f94
+r1 24 10 cafc5a04851a1740 43d2bea7cdcfa3fd
+circle 24 22 7d30dc15e5551a83 d66917bad970b052
+cross 24 22 9b16c177b218e2b9 5c94cb4de26e1ed3
+folder_check 272 22 688cc835b1100a15 32c73145aad8e2f5
+folder 200 22 4dde0d38c8fafd1d ba8c2ede00d5d285
+no_folder 304 22 7a43eb098118b635 7e801be92ad09975

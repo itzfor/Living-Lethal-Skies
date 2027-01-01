@@ -1,0 +1,35 @@
+# Mission 3: islands in the open sea, 11:00, under a grey, bluish layer of cloud. (Values: gs_hw_look.inl.)
+water = 3
+ground = 2
+clouds = 1 1.0 30 14
+devils = 0
+wind = 0.919 0.394 0 0
+# cool, damp air; what sun there is comes softly through the cloud
+skyTop = 0.40 0.47 0.56 1300
+skyTopHigh = 0.22 0.34 0.52 1.8
+skyLow = 0.56 0.62 0.69 42000
+skyLowHigh = 0.52 0.60 0.70 0.80
+haze = 0.52 0.585 0.66 0.90
+hazeSun = 0.63 0.67 0.72 0.75
+glow = 0.92 0.94 0.96 0.03
+sunLight = 0.35 0.355 0.36 .72
+shade = 0.46 0.485 0.51 0.35
+objSun = 0.42 0.42 0.42
+objShade = 0.46 0.50 0.55
+objBelow = 0.07 0.10 0.12
+gradeShade = 0.96 1.01 1.07
+gradeSun = 0.98 1.00 1.03
+cloudSun = 1.00 1.01 1.03 0.84
+cloudHigh = 0.56 0.62 0.70
+cloudLow = 0.46 0.51 0.58
+cloudBelow = 0.08 0.11 0.13
+beam = 0.38 0.43 0.49 0.25
+beamSun = 0.56 0.60 0.65 0.14
+shaft = 0.92 0.95 1.0
+wispLow = 0.70 0.75 0.80 0.14
+sea = 0.018 0.050 0.075 1.0
+seaShallow = 0.10 0.24 0.26 0.60
+waves = 1.15 1.15 0.35 1.0
+fog = 1 1 0.925 0.925 0.925 0.853 0.739 0.639 0.553 0.479 0.417 0.363 0.317 0.275 0.24 0.209 0.178 0.153 0.129 0.11 0.092 0.0731 0.0559 0.0434 0.0291 0.0153 0.00614 0 0 0 0 0
+# How much planes, windows and wet ground mirror the sky.
+gloss = 0.7

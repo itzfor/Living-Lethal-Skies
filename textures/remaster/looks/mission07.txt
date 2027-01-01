@@ -1,0 +1,36 @@
+# Mission 7: a ruined city on dry ground, 11:00, violet-grey thunderstorm with rain. (Values: gs_hw_look.inl.)
+ground = 4 0 0 0.5
+clouds = 1 1.0 34 14
+devils = 0
+wind = 0.919 0.394 0 0
+skyTop = 0.23 0.22 0.27 1.3e+03
+skyTopHigh = 0.179 0.172 0.211 1.8
+skyLow = 0.42 0.38 0.42 2.4e+04
+skyLowHigh = 0.395 0.357 0.395 0.8
+haze = 0.36 0.33 0.355 0.9
+hazeSun = 0.412 0.391 0.418 1.25
+glow = 0.96 0.94 1 0.02
+sunLight = 0.23 0.226 0.24 0.72
+shade = 0.36 0.35 0.39 0.3
+objSun = 0.258 0.253 0.269
+objShade = 0.335 0.339 0.398
+objBelow = 0.0422 0.0387 0.0417
+gradeShade = 0.982 0.955 1.06
+gradeSun = 1.03 1.01 1.08
+cloudSun = 0.979 0.959 1.02 0.9
+cloudHigh = 0.385 0.372 0.427
+cloudLow = 0.369 0.346 0.384
+cloudBelow = 0.0792 0.0726 0.0781
+ice = 0.454 0.425 0.462 0.8
+beam = 0.27 0.247 0.266 0.28
+beamSun = 0.354 0.333 0.357 0.16
+shaft = 0.96 0.94 1
+wispLow = 0.414 0.38 0.408 0.14
+wispCloud = 0.462 0.418 0.462 0.45
+stone = 0.223 0.21 0.203 0.6
+night = 0 0 1.5 1.0
+gradeShade = 1.04 1.04 1.06
+gradeSun = 0.94 0.95 0.90
+fog = 1 1 1 1 1 1 1 1 0.953 0.884 0.808 0.732 0.66 0.592 0.528 0.47 0.416 0.366 0.32 0.277 0.238 0.201 0.167 0.135 0.106 0.0785 0.0519 0.0288 0 0 0 0
+# How much planes, windows and wet ground mirror the sky.
+gloss = 0.7

@@ -208,9 +208,9 @@ Found a bug? Open an issue with the mission number, a screenshot, and what you w
 
 ## Source code and licenses
 
-PS2Recomp and our changes to it, the launcher and the tools are free software under the GNU GPL v3. If you share a changed version, keep the credits, say that it is changed, and give it a name of its own (see `NOTICE.txt`). The source is on this page as `Living Lethal Skies 1.0 source.zip`. The license texts are in the folder `licences` of the game.
+PS2Recomp and our changes to it, the launcher and the tools are free software under the GNU GPL v3. If you share a changed version, keep the credits, say that it is changed, and give it a name of its own (see `NOTICE.txt`). The source code is included directly in this repository (and also available on the releases page as `Living Lethal Skies 1.0 source.zip`). The license texts are in the folder `licences`.
 
-The license covers our work, not the original game. To build the game from source, you generate the translated game code from your own copy; the README of the source explains how.
+The license covers our work, not the original game. To build the game from source, you generate the translated game code from your own copy; [BUILDING.md](BUILDING.md) explains how.
 
 ---
 

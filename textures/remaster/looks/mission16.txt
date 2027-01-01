@@ -1,0 +1,34 @@
+# Mission 16: the city of mission 7 at 17:00: brown, dusty air. (Values: gs_hw_look.inl.)
+ground = 4
+clouds = 0 0.8 24 8
+devils = 0
+wind = 0.919 0.394 0 0
+skyTop = 0.44 0.34 0.28 1.3e+03
+skyTopHigh = 0.273 0.211 0.174 1.8
+skyLow = 0.68 0.51 0.41 2.6e+04
+skyLowHigh = 0.639 0.479 0.385 0.8
+haze = 0.6 0.45 0.36 0.9
+hazeSun = 0.702 0.538 0.406 1.35
+glow = 1 0.78 0.56 0.06
+sunLight = 0.42 0.328 0.235 .72
+shade = 0.42 0.36 0.32 0.55
+objSun = 0.47 0.367 0.263
+objShade = 0.391 0.349 0.326
+objBelow = 0.0704 0.0528 0.0422
+gradeShade = 1.15 0.982 0.873
+gradeSun = 1.33 1.04 0.747
+cloudSun = 1.3 1.01 0.728 0.9
+cloudHigh = 0.535 0.44 0.38
+cloudLow = 0.516 0.409 0.345
+cloudBelow = 0.132 0.099 0.0792
+ice = 0.748 0.571 0.436 0.8
+beam = 0.45 0.338 0.27 0.28
+beamSun = 0.6 0.457 0.35 0.16
+shaft = 1 0.78 0.56
+wispLow = 0.69 0.517 0.414 0.14
+wispCloud = 0.748 0.561 0.451 0.45
+sun = 0.70 -0.36 -0.62
+things = 7
+fog = 1 1 0.931 0.931 0.931 0.855 0.743 0.644 0.56 0.488 0.426 0.373 0.328 0.287 0.253 0.222 0.192 0.169 0.145 0.125 0.105 0.0898 0.0719 0.0593 0.0447 0.033 0.0216 0.0124 0 0 0 0
+# How much planes, windows and wet ground mirror the sky.
+gloss = 0.6

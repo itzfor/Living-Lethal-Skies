@@ -1,0 +1,25 @@
+/bin/
+/intermediate/
+.vs/
+out
+.vscode
+build
+
+*.exe
+*.ilk
+*.exp
+*.log
+*.tlog
+*.ipch
+
+# Now we can place the dump code here and test while expand the Runtime
+# (tracked on lethal-skies) ps2xRuntime/include/ps2_recompiled_functions.h
+# (tracked on lethal-skies) ps2xRuntime/include/ps2_recompiled_stubs.h
+# (tracked on lethal-skies) ps2xRuntime/src/runner/ps2_recompiled_functions.cpp
+# (tracked on lethal-skies) ps2xRuntime/src/runner/register_functions.cpp
+ps2xRuntime/output
+# (tracked on lethal-skies) ps2xRuntime/src/runner
+android/app/.cxx/
+android/local.properties
+android/.gradle/ 
+.idea/

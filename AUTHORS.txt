@@ -1,0 +1,19 @@
+LIVING LETHAL SKIES: WHO MADE IT
+
+itzfor (https://github.com/itzfor)
+    Creator and director of Living Lethal Skies: the idea and the goals of the
+    project, the look of every mission ("Living Skies"), the choice and judging
+    of clouds, light, fire, smoke, models and explosions, the upscaled pictures
+    of the planes, the arcade flight tuning, the controls, the options and the
+    launcher's design, and the test flights in which the bugs were found.
+
+    The code of Living Lethal Skies was written with Claude Code (Anthropic),
+    under the direction of itzfor.
+
+ran-j and the contributors of PS2Recomp (https://github.com/ran-j/PS2Recomp)
+    The recompiler and runtime this PC version is built on.
+
+The original game, "Lethal Skies: Elite Pilot - Team SW", is by Asmik Ace and
+Sammy.
+
+Libraries, tools and photos by others: see "READ ME.txt" in the folder licences.

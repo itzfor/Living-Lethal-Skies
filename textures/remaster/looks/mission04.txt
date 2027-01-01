@@ -1,0 +1,34 @@
+# Mission 4: a deep green canyon at sunset, 18:00: salmon low down, violet above. (Values: gs_hw_look.inl.)
+water = 0
+ground = 2
+clouds = 0 0.9 16 6
+devils = 0
+wind = 0.919 0.394 0 0
+# evening air: warm haze in the valleys, the sky turns from salmon to violet
+skyTop = 0.36 0.33 0.50 1500
+skyTopHigh = 0.22 0.22 0.42 1.5
+skyLow = 0.80 0.56 0.50 60000
+skyLowHigh = 0.76 0.52 0.52 0.80
+haze = 0.59 0.44 0.41 0.85
+hazeSun = 0.86 0.60 0.47 0.55
+glow = 1.0 0.66 0.40 0.10
+glowNear = 0.10 70 9 0.07
+sunLight = 0.62 0.44 0.32 .72
+shade = 0.40 0.36 0.43 0.45
+objSun = 0.66 0.46 0.33
+objShade = 0.38 0.35 0.43
+objBelow = 0.09 0.075 0.05
+gradeShade = 0.98 0.96 1.06
+gradeSun = 1.12 1.00 0.90
+cloudSun = 1.34 0.92 0.68 0.90
+cloudHigh = 0.50 0.42 0.58
+cloudLow = 0.50 0.40 0.50
+cloudBelow = 0.16 0.10 0.09
+ice = 1.0 0.72 0.66 1.0
+beam = 0.46 0.35 0.38 0.32
+beamSun = 0.80 0.52 0.38 0.26
+shaft = 1.0 0.70 0.46
+wispLow = 0.80 0.58 0.52 0.12
+fog = 1 1 1 1 1 0.802 0.635 0.521 0.435 0.367 0.313 0.269 0.232 0.201 0.174 0.151 0.131 0.113 0.0968 0.0826 0.0698 0.0582 0.0475 0.038 0.029 0.021 0.0134 0.00663 0 0 0 0
+# How much planes, windows and wet ground mirror the sky.
+gloss = 0.8

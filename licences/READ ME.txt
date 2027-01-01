@@ -1,0 +1,40 @@
+LIVING LETHAL SKIES: LICENCES
+
+The program (bin\LivingLethalSkies.exe) is built on PS2Recomp by ran-j
+(https://github.com/ran-j/PS2Recomp), changed for this game in December 2026.
+PS2Recomp and our changes to it, the launcher and our tools are under the GNU
+General Public License, version 3 (PS2Recomp-GPL-3.0.txt). There is no warranty.
+Living Lethal Skies is Copyright (C) 2026 itzfor. Who did what: AUTHORS.txt.
+The credits must be kept: NOTICE.txt.
+
+SOURCE CODE: "Living Lethal Skies <version> source.zip", on the same page as
+this download. Its README says what is in it, what is not, and why.
+
+The code and art of the original game belong to their owners. The licences here
+do not cover them and give nobody any right to them.
+
+What else is inside:
+  PS2Recomp                GPL 3.0       PS2Recomp-GPL-3.0.txt
+  raylib 5.5, GLFW         zlib          raylib.txt, glfw.txt
+  Dear ImGui               MIT           imgui.txt
+  rlImGui                  zlib          rlImGui.txt
+  JSON for Modern C++      MIT           nlohmann-json.txt
+  miniz (one small change) MIT           miniz.txt
+  FFmpeg n7.1              LGPL 2.1+     ffmpeg-LGPL-2.1.txt
+  libjxl, highway, skcms   BSD / Apache  libjxl.txt, highway.txt, skcms.txt
+  libwebp                  BSD           libwebp.txt
+  brotli                   MIT           brotli.txt
+  zlib                     zlib          zlib.txt
+  Microsoft Visual C++ runtime files, given with it as Microsoft allows
+
+FFmpeg is used unchanged, as separate DLL files that you may replace. The files:
+  https://github.com/System233/ffmpeg-msvc-prebuilt/releases/tag/n7.1-241205
+Its source:
+  https://github.com/FFmpeg/FFmpeg/tree/n7.1
+
+The maker of HD textures (folder "maker") uses:
+  realesrgan-ncnn-vulkan   MIT           realesrgan-ncnn-vulkan.txt
+  Real-ESRGAN model        BSD           Real-ESRGAN-model.txt
+  Python, NumPy, SciPy, Pillow: their licences are in maker\python
+
+Photos of stone, metal and plaster: Poly Haven (https://polyhaven.com), CC0.
