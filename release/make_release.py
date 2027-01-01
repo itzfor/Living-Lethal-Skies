@@ -36,6 +36,7 @@ assert 'LivingLethalSkies.exe' not in running, 'close the game first'
 os.makedirs(out, exist_ok=True)
 data, bin_, maker, licences = fresh('data'), fresh('bin'), fresh('maker'), fresh('licences')
 for f in os.listdir('release/licences'): copy('release/licences/' + f, os.path.join(licences, f))
+if os.path.isfile('recomplauncher.json'): copy('recomplauncher.json', os.path.join(out, 'recomplauncher.json'))
 copy('release/hd_pack_url.txt', os.path.join(data, 'hd_pack.txt'))
 for f in ours: copy(f, os.path.join(data, f[len(art) + 1:]))
 copy(build + '/ps2EntryRunner.exe', os.path.join(bin_, 'LivingLethalSkies.exe'))
