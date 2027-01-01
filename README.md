@@ -4,6 +4,8 @@
 
 **A PC version of the PlayStation 2 air combat game *Lethal Skies: Elite Pilot - Team SW*, with new skies, light, clouds, fire and smoke in all 20 missions, HD textures, widescreen, modern controls and an arcade flight mode.**
 
+<a href="https://recomplauncher.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://recomplauncher.com/assets/press/launcher/badge-light.svg"><img alt="Get it on RecompLauncher" src="https://recomplauncher.com/assets/press/launcher/badge-dark.svg" height="48"></picture></a>
+
 It runs as a normal Windows program: no emulator and no BIOS. You need your own copy of the game (US version) as an ISO file.
 
 > **Play it with the HD textures!** The game was built and tuned with them, and it takes one click to get them. [See why](#hd-textures-strongly-recommended).
